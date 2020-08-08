@@ -47,7 +47,7 @@ Line:
 
 _Italics_
 
-```
+```javascript
 Code:
 if(isCode) {
   console.log("Do code styling");
